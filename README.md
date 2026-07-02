@@ -1,6 +1,6 @@
-# 👨‍💼 Employee Attrition Prediction using Machine Learning
+# Employee Attrition Prediction using Machine Learning
 
-## 📌 Project Overview
+##  Project Overview
 
 Employee attrition is one of the biggest challenges faced by organizations. This project uses Machine Learning to predict whether an employee is likely to leave the company based on various personal and job-related factors. The goal is to help HR departments identify at-risk employees and make informed retention decisions.
 
@@ -8,7 +8,7 @@ The project covers the complete Data Science workflow, including data preprocess
 
 ---
 
-## 🎯 Objectives
+## Objectives
 
 - Predict employee attrition using historical HR data.
 - Identify the key factors influencing employee turnover.
@@ -18,7 +18,7 @@ The project covers the complete Data Science workflow, including data preprocess
 
 ---
 
-## 📂 Dataset
+##  Dataset
 
 **Dataset:** IBM HR Analytics Employee Attrition & Performance Dataset
 
@@ -35,7 +35,7 @@ The dataset contains employee information such as:
 - Overtime
 - Years at Company
 - Performance Rating
-- And many more...
+- And many more
 
 **Target Variable**
 
@@ -43,9 +43,8 @@ The dataset contains employee information such as:
   - Yes
   - No
 
----
 
-## 🛠 Technologies Used
+## Technologies Used
 
 - Python
 - Pandas
@@ -114,64 +113,38 @@ A Gradio interface allows users to enter employee details and predict:
 - Employee Likely to Stay
 - Employee Likely to Leave
 
-The application also displays prediction probabilities.
+The application also displays prediction probabilities
+##  Results
 
----
+ High prediction accuracy using the optimized Random Forest model.
 
-## 📈 Results
-
-✅ High prediction accuracy using the optimized Random Forest model.
-
-The model successfully identifies employees at risk of leaving, making it useful for HR analytics and employee retention strategies.
-
----
-
-## 📁 Project Structure
-
-```
-Employee-Attrition-Prediction/
-│
-├── Employee_Attrition.ipynb
-├── employee_attrition_model.pkl
-├── gradio_app.py
-├── WA_Fn-UseC_-HR-Employee-Attrition.csv
-├── README.md
-└── requirements.txt
-```
-
----
-
+The model successfully identifies employees at risk of leaving, making it useful for HR analytics and employee retention strategies
 ## 🚀 How to Run
 
 ### Clone the Repository
 
-```bash
-git clone https://github.com/your-username/Employee-Attrition-Prediction.git
-```
+
+git clone https://github.com/mel-108/Employee-Attrition-Prediction.git
+
 
 ### Install Dependencies
 
-```bash
 pip install -r requirements.txt
-```
 
 ### Run the Notebook
 
 Open
-
-```
 Employee_Attrition.ipynb
-```
 
 or launch the Gradio application
 
-```bash
+bash
 python gradio_app.py
-```
 
----
 
-## 📊 Machine Learning Pipeline
+
+
+## Machine Learning Pipeline
 
 ```
 Dataset
@@ -197,7 +170,7 @@ Gradio Prediction App
 
 ---
 
-## 💡 Key Features
+## key Features
 
 - End-to-end Machine Learning project
 - Comprehensive Exploratory Data Analysis
@@ -210,7 +183,7 @@ Gradio Prediction App
 
 ---
 
-## 📚 Future Improvements
+## Future Improvements
 
 - Deploy using Streamlit or Flask
 - Cloud deployment (Render, Hugging Face Spaces, AWS)
@@ -220,12 +193,12 @@ Gradio Prediction App
 
 ---
 
-## 👤 Author
+## Author
 
 **Melwin A**
 
 Aspiring Data Scientist | Machine Learning Enthusiast
 
----
 
-## ⭐ If you found this project helpful, consider giving it a Star!
+
+##  If you found this project helpful, consider giving it a Star!
