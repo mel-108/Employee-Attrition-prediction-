@@ -119,12 +119,12 @@ The application also displays prediction probabilities
  High prediction accuracy using the optimized Random Forest model.
 
 The model successfully identifies employees at risk of leaving, making it useful for HR analytics and employee retention strategies
-## 🚀 How to Run
+##  How to Run
 
 ### Clone the Repository
 
 
-git clone https://github.com/mel-108/Employee-Attrition-Prediction.git
+git clone https://github.com/mel-108/Employee-Attrition-prediction-.git
 
 
 ### Install Dependencies
